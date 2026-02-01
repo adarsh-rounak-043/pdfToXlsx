@@ -1,0 +1,6 @@
+venv/
+data/
+output/
+sample/
+output_excel/
+final_output.xlsx
